@@ -16,7 +16,7 @@ export default function Home() {
 
                 <div className="pt-6">
                     <Link
-                        to="/query"
+                        to="/SQLPage"
                         className="group relative inline-flex items-center px-10 py-4 bg-slate-900 text-white font-medium rounded-full hover:bg-indigo-600 transform hover:-translate-y-1 transition-all duration-300 shadow-[0_10px_20px_rgba(79,70,229,0.2)]"
                     >
                         Comenzar ahora
